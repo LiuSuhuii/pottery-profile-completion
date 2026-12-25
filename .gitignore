@@ -1,0 +1,11 @@
+# Only the release files belong in Git.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/model.py
+!/train.py
+!/validate.py
+!/test.py
+!/simclr.py
